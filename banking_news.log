@@ -1,0 +1,105 @@
+[2026-02-07 21:35:54,993] 
+======================================================================
+[2026-02-07 21:35:54,993] \U0001f3e6 BANGLADESH BANKING NEWS ANALYZER (Optimized)
+[2026-02-07 21:35:54,993] \U0001f4c5 Date: February 07, 2026
+[2026-02-07 21:35:54,994] ======================================================================
+[2026-02-07 21:35:54,996] 
+\U0001f1e7\U0001f1e9 Scraping Bangladesh News Sources...
+[2026-02-07 21:35:54,996] ----------------------------------------------------------------------
+[2026-02-07 21:35:54,997]   \U0001f4f0 Scraping Financial Express...
+[2026-02-07 21:35:59,356]     \u2705 Found 0 articles
+[2026-02-07 21:36:01,359]   \U0001f4f0 Scraping The Business Standard...
+[2026-02-07 21:36:02,225]     \u2705 Found 13 articles
+[2026-02-07 21:36:04,228]   \U0001f4f0 Scraping The Daily Star...
+[2026-02-07 21:36:05,057]     \u2705 Found 12 articles
+[2026-02-07 21:36:07,060]   \U0001f4f0 Scraping New Age Bangladesh...
+[2026-02-07 21:36:08,108]     \u26a0\ufe0f Status 404
+[2026-02-07 21:36:10,110] 
+  \U0001f1e7\U0001f1e9 Bangla News Sources:
+[2026-02-07 21:36:10,111]   \U0001f4f0 Scraping \u09aa\u09cd\u09b0\u09a5\u09ae \u0986\u09b2\u09cb (Prothom Alo - Bangla)...
+[2026-02-07 21:36:10,687]     \u2705 Found 0 Bangla articles
+[2026-02-07 21:36:12,691]   \U0001f4f0 Scraping \u09af\u09c1\u0997\u09be\u09a8\u09cd\u09a4\u09b0 (Jugantor - Bangla)...
+[2026-02-07 21:36:13,243]     \u2705 Found 0 Bangla articles
+[2026-02-07 21:36:15,245]   \U0001f4f0 Scraping \u09b8\u09ae\u0995\u09be\u09b2 (Samakal - Bangla)...
+[2026-02-07 21:36:17,023]     \u2705 Found 17 Bangla articles
+[2026-02-07 21:36:19,025] ----------------------------------------------------------------------
+[2026-02-07 21:36:19,025] \u2705 Total scraped: 40 Bangladesh articles (English + Bangla)
+
+[2026-02-07 21:36:19,026] \U0001f50d Fetching Bangladesh Banking News (NewsAPI)...
+[2026-02-07 21:36:21,169]   Bangladesh bank: 10 articles
+[2026-02-07 21:36:22,756]   Bangladesh banking: 8 articles
+[2026-02-07 21:36:24,920]   Bangladesh dollar: 10 articles
+[2026-02-07 21:36:26,694]   Bangladesh remittance: 0 articles
+[2026-02-07 21:36:27,696]   Total from NewsAPI: 28
+
+[2026-02-07 21:36:27,704] \U0001f30d Fetching Global Banking News...
+[2026-02-07 21:36:28,267]   Federal Reserve: 2 articles
+[2026-02-07 21:36:29,268]   Returning 2 global articles
+
+[2026-02-07 21:36:29,270] \U0001f504 Removing duplicates...
+[2026-02-07 21:36:29,273]   Removed 5 duplicates
+[2026-02-07 21:36:29,273]   Total unique: 65
+
+[2026-02-07 21:36:29,274] \U0001f4ca Analyzing sentiment...
+[2026-02-07 21:36:29,278]   Bangladesh: 63 articles
+[2026-02-07 21:36:29,278]   Global: 2 articles
+
+[2026-02-07 21:36:29,279] \U0001f4c4 Generating PDF...
+[2026-02-07 21:36:29,308] 
+\u2705 PDF: Banking_News_Report_20260207_213554.pdf
+[2026-02-07 21:36:29,308] \U0001f4c1 Location: E:\App\Banking_news_sentiment\Banking_News_Report_20260207_213554.pdf
+[2026-02-07 21:37:16,775] 
+======================================================================
+[2026-02-07 21:37:16,775] \U0001f3e6 BANGLADESH BANKING NEWS ANALYZER (Optimized)
+[2026-02-07 21:37:16,775] \U0001f4c5 Date: February 07, 2026
+[2026-02-07 21:37:16,776] ======================================================================
+[2026-02-07 21:37:16,777] 
+\U0001f1e7\U0001f1e9 Scraping Bangladesh News Sources...
+[2026-02-07 21:37:16,777] ----------------------------------------------------------------------
+[2026-02-07 21:37:16,777]   \U0001f4f0 Scraping Financial Express...
+[2026-02-07 21:37:19,068]     \u26a0\ufe0f Status 500
+[2026-02-07 21:37:21,072]   \U0001f4f0 Scraping The Business Standard...
+[2026-02-07 21:37:21,373]     \u2705 Found 13 articles
+[2026-02-07 21:37:23,375]   \U0001f4f0 Scraping The Daily Star...
+[2026-02-07 21:37:31,450]     \u2705 Found 12 articles
+[2026-02-07 21:37:33,453]   \U0001f4f0 Scraping New Age Bangladesh...
+[2026-02-07 21:37:37,445]     \u26a0\ufe0f Status 404
+[2026-02-07 21:37:39,450] 
+  \U0001f1e7\U0001f1e9 Bangla News Sources:
+[2026-02-07 21:37:39,451]   \U0001f4f0 Scraping \u09aa\u09cd\u09b0\u09a5\u09ae \u0986\u09b2\u09cb (Prothom Alo - Bangla)...
+[2026-02-07 21:37:40,707]     \u2705 Found 0 Bangla articles
+[2026-02-07 21:37:42,709]   \U0001f4f0 Scraping \u09af\u09c1\u0997\u09be\u09a8\u09cd\u09a4\u09b0 (Jugantor - Bangla)...
+[2026-02-07 21:37:43,170]     \u2705 Found 0 Bangla articles
+[2026-02-07 21:37:45,172]   \U0001f4f0 Scraping \u09b8\u09ae\u0995\u09be\u09b2 (Samakal - Bangla)...
+[2026-02-07 21:37:46,222]     \u2705 Found 17 Bangla articles
+[2026-02-07 21:37:48,225] ----------------------------------------------------------------------
+[2026-02-07 21:37:48,225] \u2705 Total scraped: 40 Bangladesh articles (English + Bangla)
+
+[2026-02-07 21:37:48,226] \U0001f50d Fetching Bangladesh Banking News (NewsAPI)...
+[2026-02-07 21:37:48,795]   Bangladesh bank: 10 articles
+[2026-02-07 21:37:50,327]   Bangladesh banking: 8 articles
+[2026-02-07 21:37:51,848]   Bangladesh dollar: 10 articles
+[2026-02-07 21:37:53,374]   Bangladesh remittance: 0 articles
+[2026-02-07 21:37:54,375]   Total from NewsAPI: 28
+
+[2026-02-07 21:37:54,379] \U0001f30d Fetching Global Banking News...
+[2026-02-07 21:37:54,993]   Federal Reserve: 2 articles
+[2026-02-07 21:37:55,994]   Returning 2 global articles
+
+[2026-02-07 21:37:55,997] \U0001f504 Removing duplicates...
+[2026-02-07 21:37:56,004]   Removed 5 duplicates
+[2026-02-07 21:37:56,005]   Total unique: 65
+
+[2026-02-07 21:37:56,005] \U0001f4ca Analyzing sentiment...
+[2026-02-07 21:37:56,010]   Bangladesh: 63 articles
+[2026-02-07 21:37:56,010]   Global: 2 articles
+
+[2026-02-07 21:37:56,010] \U0001f4c4 Generating PDF...
+[2026-02-07 21:37:56,036] 
+\u2705 PDF: Banking_News_Report_20260207_213716.pdf
+[2026-02-07 21:37:56,036] \U0001f4c1 Location: E:\App\Banking_news_sentiment\Banking_News_Report_20260207_213716.pdf
+[2026-02-07 21:37:56,037] \U0001f310 HTML report created: reports/weekly_report.html
+[2026-02-07 21:37:56,037] \U0001f4f1 WhatsApp summary created: reports/whatsapp_summary.txt
+[2026-02-07 21:37:56,040] 
+\u2705 COMPLETED
+

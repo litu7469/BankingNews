@@ -1,0 +1,15 @@
+# Configuration for Bangladesh Banking News Sentiment Analyzer
+
+# NewsAPI Key - Get free key from https://newsapi.org/
+news_api_key: "c87790c80442412c9d20724817d43279"
+
+# Analysis Settings
+max_banks_to_track: 10
+days_to_analyze: 7
+
+# PDF Output Settings
+pdf_filename: "Bangladesh_Banking_News_Sentiment_Report.pdf"
+
+# Logging
+log_level: "INFO"
+log_file: "banking_news_analysis.log"

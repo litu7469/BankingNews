@@ -1,0 +1,18 @@
+🏦 Weekly Banking News Sentiment
+📅 Week Ending: 07 Feb 2026
+
+🇧🇩 Bangladesh Banking News
+• Total News: 63
+• Sentiment: 🟢 12 | 🔴 4 | 🟡 47
+• Banking-Sensitive: 13
+
+📰 Key Headlines:
+🟡 Interim govt will not amend Bangladesh Bank Order to ensure full autonomy: Finance adviser
+🔴 Agrani Bank cuts defaulted loans by Tk3,584cr in 2025
+🟡 Bangladesh Bank buys another $196m from commercial banks
+
+🌍 Global Banking News
+• Total: 2
+
+📄 Full Report:
+https://litu7469.github.io/BankingNews/reports/weekly_report.html
